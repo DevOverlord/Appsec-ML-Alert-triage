@@ -1,6 +1,6 @@
 # AppSec ML Alert Triage
 
-> **Author:** Devjyoti Raha
+> **Author:** Dr. Devjyoti Raha
 Reproducible ML and graph-learning experiments for prioritizing application-security alerts and detecting risky dismissals.
 
 ## Research context
